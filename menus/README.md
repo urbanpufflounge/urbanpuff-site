@@ -4,13 +4,14 @@ Served at **https://urbanpufflounge.com/menus/** (the table QR codes point here)
 
 ```
 menus/
-  index.html                  Mobile menu page (3 tabs: Bar, Beer/Wine/Hookah, Kitchen)
+  index.html                  Mobile menu page (4 tabs: Bar, Beer & Wine, Kitchen, Hookah)
   images/                     Menu pages as pictures (.webp for phones, .jpg fallback)
     page-1-bar-collection.*
-    page-2-beer-wine-hookah.*
+    page-2-beer-wine.*
     page-3-kitchen.*
+    page-4-hookah.*
   pdf/
-    urban-puff-full-menu.pdf  All 3 pages, US Letter, print-ready
+    urban-puff-full-menu.pdf  All 4 pages, US Letter, print-ready
   source/                     Editable HTML of each page + its fonts
     page-*.html
     fonts/
