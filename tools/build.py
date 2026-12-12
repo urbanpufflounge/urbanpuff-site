@@ -1364,6 +1364,11 @@ def build_sitemap():
         urls += ('\n  <url><loc>%s</loc><lastmod>%s</lastmod>'
                  '<changefreq>%s</changefreq><priority>%s</priority></url>'
                  % (loc, today, freq, prio))
+        if f == "menu.html":
+            # Table QR menu, hand-made in menus/ (not generated here)
+            urls += ('\n  <url><loc>%s/menus/</loc><lastmod>%s</lastmod>'
+                     '<changefreq>weekly</changefreq><priority>0.9</priority></url>'
+                     % (SITE["domain"], today))
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s\n</urlset>\n' % urls)
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(xml)
