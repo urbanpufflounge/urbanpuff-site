@@ -22,4 +22,5 @@ menus/
 1. Edit the page in `source/` (or the "Urban Puff full menu" design in Claude).
 2. Re-export each page as an image (1632 × 2112 px) into `images/`, same file names.
 3. Re-export the PDF into `pdf/urban-puff-full-menu.pdf`.
-4. Commit and push — `index.html` does not need to change.
+4. In `index.html`, change every `?v=` number after the image names to today's date (e.g. `?v=20261224`), so phones load the new pictures instead of old cached ones.
+5. Commit and push.
